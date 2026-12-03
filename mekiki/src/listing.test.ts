@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { parseAddress } from './format'
 import { tidy } from './panels/Decompile'
-import { buildListing, functionAt, parseCodeMap, rowOfAddress, RowKind } from './listing'
+import { absoluteOperand, buildListing, functionAt, parseCodeMap, rowOfAddress, RowKind } from './listing'
 import type { FunctionRow, Report, SectionRow } from './report'
 
 const sec = (index: number, name: string, addr: number, size: number, extra: Partial<SectionRow> = {}): SectionRow => ({
@@ -19,8 +19,8 @@ const fn = (start: number, size: number, name: string | null = null): FunctionRo
 
 function report(sections: SectionRow[], fns: FunctionRow[]): Report {
   return {
-    version: 3,
-    file: { size: 0, class: 'ELF64', endian: 'little', machine: 'x86-64', kind: 'executable', entry: 0, stripped: false, sections: sections.length, segments: 0 },
+    version: 4,
+    file: { format: 'ELF', size: 0, class: 'ELF64', endian: 'little', machine: 'x86-64', kind: 'executable', entry: 0, stripped: false, sections: sections.length, segments: 0, pdb_path: null },
     rustc_commit: null,
     functions: { total: fns.length, user: 0, dependency: 0, std: 0, unknown: fns.length },
     function_rows: fns,
@@ -30,6 +30,7 @@ function report(sections: SectionRow[], fns: FunctionRow[]): Report {
     crates: [],
     warnings: [],
     warnings_omitted: 0,
+    imports: [],
   }
 }
 
@@ -122,6 +123,14 @@ describe('parseAddress', () => {
     expect(parseAddress(' 1A2b ')).toBe(0x1a2b)
     expect(parseAddress('main')).toBeNull()
     expect(parseAddress('')).toBeNull()
+  })
+})
+
+describe('absoluteOperand', () => {
+  it('finds the slot of a 32-bit call through the IAT', () => {
+    expect(absoluteOperand('dword ptr [0x41f278]')).toBe(0x41f278)
+    expect(absoluteOperand('qword ptr [rax+0x10]')).toBeNull()
+    expect(absoluteOperand('rax, rbx')).toBeNull()
   })
 })
 

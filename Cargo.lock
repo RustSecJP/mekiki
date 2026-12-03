@@ -337,6 +337,7 @@ dependencies = [
  "unforge-analysis",
  "unforge-disasm",
  "unforge-elf",
+ "unforge-pe",
  "unforge-sigs",
 ]
 
@@ -346,6 +347,7 @@ version = "0.1.0"
 dependencies = [
  "rustc-demangle",
  "unforge-elf",
+ "unforge-pe",
 ]
 
 [[package]]
@@ -367,6 +369,7 @@ dependencies = [
  "iced-x86",
  "unforge-analysis",
  "unforge-elf",
+ "unforge-pe",
 ]
 
 [[package]]
@@ -380,6 +383,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "unforge-pe"
+version = "0.1.0"
+
+[[package]]
 name = "unforge-report"
 version = "0.1.0"
 dependencies = [
@@ -388,6 +395,7 @@ dependencies = [
  "unforge-analysis",
  "unforge-disasm",
  "unforge-elf",
+ "unforge-pe",
  "unforge-sigs",
 ]
 
@@ -395,9 +403,11 @@ dependencies = [
 name = "unforge-sigs"
 version = "0.1.0"
 dependencies = [
+ "rustc-demangle",
  "unforge-analysis",
  "unforge-disasm",
  "unforge-elf",
+ "unforge-pe",
 ]
 
 [[package]]
