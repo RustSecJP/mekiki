@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://rustsecjp.github.io/mekiki/"><b>Website</b></a> ·
-  <a href="https://github.com/RustSecJP/mekiki/releases/latest"><b>Download</b></a> ·
+  <a href="https://reflex-hs.github.io/mekiki/"><b>Website</b></a> ·
+  <a href="https://github.com/reflex-hs/mekiki/releases/latest"><b>Download</b></a> ·
   <a href="README.ja.md">日本語</a>
 </p>
 
@@ -33,12 +33,12 @@ Mekiki reads Linux ELF and Windows PE files (`.exe` / `.dll`) for x86-64 and x86
 
 | System | File |
 | --- | --- |
-| macOS (Apple silicon and Intel) | [Mekiki-macos-universal.dmg](https://github.com/RustSecJP/mekiki/releases/latest/download/Mekiki-macos-universal.dmg) |
-| Linux (any distribution) | [Mekiki-linux-x86_64.AppImage](https://github.com/RustSecJP/mekiki/releases/latest/download/Mekiki-linux-x86_64.AppImage) |
-| Linux (Debian, Ubuntu) | [Mekiki-linux-amd64.deb](https://github.com/RustSecJP/mekiki/releases/latest/download/Mekiki-linux-amd64.deb) |
-| Windows (x64) | [Mekiki-windows-x64-setup.exe](https://github.com/RustSecJP/mekiki/releases/latest/download/Mekiki-windows-x64-setup.exe) |
+| macOS (Apple silicon and Intel) | [Mekiki-macos-universal.dmg](https://github.com/reflex-hs/mekiki/releases/latest/download/Mekiki-macos-universal.dmg) |
+| Linux (any distribution) | [Mekiki-linux-x86_64.AppImage](https://github.com/reflex-hs/mekiki/releases/latest/download/Mekiki-linux-x86_64.AppImage) |
+| Linux (Debian, Ubuntu) | [Mekiki-linux-amd64.deb](https://github.com/reflex-hs/mekiki/releases/latest/download/Mekiki-linux-amd64.deb) |
+| Windows (x64) | [Mekiki-windows-x64-setup.exe](https://github.com/reflex-hs/mekiki/releases/latest/download/Mekiki-windows-x64-setup.exe) |
 
-All files and checksums (`SHA256SUMS`) are on the [releases page](https://github.com/RustSecJP/mekiki/releases/latest).
+All files and checksums (`SHA256SUMS`) are on the [releases page](https://github.com/reflex-hs/mekiki/releases/latest).
 
 ### Install
 
@@ -109,6 +109,6 @@ Mekiki is built on **unforge**, a set of Rust libraries in this repository that 
 
 MIT or Apache-2.0, at your option ([LICENSE-MIT](LICENSE-MIT), [LICENSE-APACHE](LICENSE-APACHE)). The decompiler in `mekiki/decompiler/ghidra/` and the processor files in `mekiki/decompiler/specs/` come from [Ghidra](https://github.com/NationalSecurityAgency/ghidra) and are under Apache-2.0 ([LICENSE](mekiki/decompiler/LICENSE-APACHE-2.0), [NOTICE](mekiki/decompiler/NOTICE)).
 
-RustSecJP is an unofficial community, not affiliated with the Rust Project or Rust Foundation.
+Mekiki is developed by [Reflex Hardware Security](https://github.com/reflex-hs). It is not affiliated with the Rust Project or the Rust Foundation.
 
 Made by [kura](https://hina-kura49.github.io/portfolio/) · [GitHub](https://github.com/hina-kura49) · [X](https://x.com/hkurashina49) · [Instagram](https://www.instagram.com/hina_kura49/) · [Facebook](https://www.facebook.com/profile.php?id=61597175063829) · [RustSecJP](https://github.com/RustSecJP)

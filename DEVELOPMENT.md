@@ -40,7 +40,7 @@ npm test             # UI unit tests
 
 ## The `unforge` command-line tool
 
-Prebuilt archives (`unforge-<target>.tar.gz`, `.zip` on Windows) are attached to each [release](https://github.com/RustSecJP/mekiki/releases/latest). From source:
+Prebuilt archives (`unforge-<target>.tar.gz`, `.zip` on Windows) are attached to each [release](https://github.com/reflex-hs/mekiki/releases/latest). From source:
 
 ```sh
 cargo run -p unforge -- elf --header --segments --sections --symbols path/to/binary
@@ -63,4 +63,4 @@ Some tests read the test executable itself as an x86-64 ELF, so run them on x86-
 
 ## Releases
 
-Pushing a `v*` tag runs `.github/workflows/release.yml`: it builds the app for macOS (universal), Linux (AppImage, .deb) and Windows, the `unforge` CLI for several targets, and publishes them with `SHA256SUMS`. Asset names carry no version, so `https://github.com/RustSecJP/mekiki/releases/latest/download/<name>` always works. The product page in `site/` is deployed by `.github/workflows/pages.yml`.
+Pushing a `v*` tag runs `.github/workflows/release.yml`: it builds the app for macOS (universal), Linux (AppImage, .deb) and Windows, the `unforge` CLI for several targets, and publishes them with `SHA256SUMS`. Asset names carry no version, so `https://github.com/reflex-hs/mekiki/releases/latest/download/<name>` always works. The product page in `site/` is deployed by `.github/workflows/pages.yml`.

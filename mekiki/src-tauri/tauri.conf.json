@@ -54,6 +54,6 @@
     "copyright": "Copyright RustSecJP contributors. MIT OR Apache-2.0; bundled Ghidra decompiler under Apache-2.0.",
     "category": "DeveloperTool",
     "shortDescription": "See what is inside a Rust binary",
-    "homepage": "https://rustsecjp.github.io/mekiki/"
+    "homepage": "https://reflex-hs.github.io/mekiki/"
   }
 }

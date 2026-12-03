@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://rustsecjp.github.io/mekiki/"><b>サイト</b></a> ·
-  <a href="https://github.com/RustSecJP/mekiki/releases/latest"><b>ダウンロード</b></a> ·
+  <a href="https://reflex-hs.github.io/mekiki/"><b>サイト</b></a> ·
+  <a href="https://github.com/reflex-hs/mekiki/releases/latest"><b>ダウンロード</b></a> ·
   <a href="README.md">English</a>
 </p>
 
@@ -33,12 +33,12 @@ Linux の ELF と Windows の PE（`.exe` / `.dll`）を、x86-64 と x86 で読
 
 | OS | ファイル |
 | --- | --- |
-| macOS（Apple シリコン・Intel） | [Mekiki-macos-universal.dmg](https://github.com/RustSecJP/mekiki/releases/latest/download/Mekiki-macos-universal.dmg) |
-| Linux（どのディストリビューションでも） | [Mekiki-linux-x86_64.AppImage](https://github.com/RustSecJP/mekiki/releases/latest/download/Mekiki-linux-x86_64.AppImage) |
-| Linux（Debian・Ubuntu） | [Mekiki-linux-amd64.deb](https://github.com/RustSecJP/mekiki/releases/latest/download/Mekiki-linux-amd64.deb) |
-| Windows（x64） | [Mekiki-windows-x64-setup.exe](https://github.com/RustSecJP/mekiki/releases/latest/download/Mekiki-windows-x64-setup.exe) |
+| macOS（Apple シリコン・Intel） | [Mekiki-macos-universal.dmg](https://github.com/reflex-hs/mekiki/releases/latest/download/Mekiki-macos-universal.dmg) |
+| Linux（どのディストリビューションでも） | [Mekiki-linux-x86_64.AppImage](https://github.com/reflex-hs/mekiki/releases/latest/download/Mekiki-linux-x86_64.AppImage) |
+| Linux（Debian・Ubuntu） | [Mekiki-linux-amd64.deb](https://github.com/reflex-hs/mekiki/releases/latest/download/Mekiki-linux-amd64.deb) |
+| Windows（x64） | [Mekiki-windows-x64-setup.exe](https://github.com/reflex-hs/mekiki/releases/latest/download/Mekiki-windows-x64-setup.exe) |
 
-すべてのファイルと、確認用のハッシュ値（`SHA256SUMS`）は [リリースのページ](https://github.com/RustSecJP/mekiki/releases/latest) にあります。
+すべてのファイルと、確認用のハッシュ値（`SHA256SUMS`）は [リリースのページ](https://github.com/reflex-hs/mekiki/releases/latest) にあります。
 
 ### 入れ方
 
@@ -109,6 +109,6 @@ Mekiki の中身は、このリポジトリにある Rust のライブラリ群 
 
 MIT または Apache-2.0 のどちらかを選んで利用できます（[LICENSE-MIT](LICENSE-MIT)、[LICENSE-APACHE](LICENSE-APACHE)）。`mekiki/decompiler/ghidra/` の逆コンパイラと `mekiki/decompiler/specs/` のプロセッサのファイルは [Ghidra](https://github.com/NationalSecurityAgency/ghidra) から写したもので、Apache-2.0 です（[LICENSE](mekiki/decompiler/LICENSE-APACHE-2.0)、[NOTICE](mekiki/decompiler/NOTICE)）。
 
-RustSecJP は非公式のコミュニティです。Rust Project、Rust Foundation とは提携していません。
+Mekiki は [Reflex Hardware Security](https://github.com/reflex-hs) が開発しています。Rust Project、Rust Foundation とは提携していません。
 
 作った人: [kura](https://hina-kura49.github.io/portfolio/) · [GitHub](https://github.com/hina-kura49) · [X](https://x.com/hkurashina49) · [Instagram](https://www.instagram.com/hina_kura49/) · [Facebook](https://www.facebook.com/profile.php?id=61597175063829) · [RustSecJP](https://github.com/RustSecJP)
