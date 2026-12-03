@@ -93,11 +93,11 @@ impl Decompiler {
     }
 
     fn stop(&mut self) {
-        if let Some(r) = self.running.take() {
-            if let Ok(mut c) = r.child.lock() {
-                let _ = c.kill();
-                let _ = c.wait();
-            }
+        if let Some(r) = self.running.take()
+            && let Ok(mut c) = r.child.lock()
+        {
+            let _ = c.kill();
+            let _ = c.wait();
         }
     }
 
@@ -124,10 +124,10 @@ impl Decompiler {
             let child = r.child.clone();
             std::thread::spawn(move || {
                 std::thread::sleep(TIMEOUT);
-                if done.lock().is_ok_and(|d| !*d) {
-                    if let Ok(mut c) = child.lock() {
-                        let _ = c.kill();
-                    }
+                if done.lock().is_ok_and(|d| !*d)
+                    && let Ok(mut c) = child.lock()
+                {
+                    let _ = c.kill();
                 }
             });
         }
@@ -204,9 +204,10 @@ fn request(r: &mut Running, addr: u64, lang: &'static str) -> Result<(String, u6
     }
 }
 
-/// What the helper needs for a file (see `unforge_report::setup`).
-pub fn target(path: PathBuf, data: Arc<Vec<u8>>) -> Target {
-    let (language, setup) = match unforge_report::setup::decompiler_setup(&data) {
+/// What the helper needs for a file (see `unforge_report::setup`), with
+/// the functions of the report (fingerprints may have added starts and names).
+pub fn target(path: PathBuf, data: Arc<Vec<u8>>, functions: &[(u64, Option<String>)]) -> Target {
+    let (language, setup) = match unforge_report::setup::decompiler_setup_for(&data, functions) {
         Some((lang, lines)) => (Some(lang.to_owned()), lines),
         None => (None, String::new()),
     };
