@@ -145,8 +145,7 @@
         <div class="inst">
           <h3>macOS</h3>
           <p>Open <a href="https://github.com/reflex-hs/mekiki/releases/latest/download/Mekiki-macos-universal.dmg">Mekiki-macos-universal.dmg</a> and drag Mekiki to Applications. It runs on Apple silicon and Intel.</p>
-          <p>The app is not signed with an Apple certificate. The first time, right-click Mekiki in Applications, choose <b>Open</b>, then <b>Open</b> again. If macOS says it "is damaged", run once:</p>
-          <pre><code>xattr -dr com.apple.quarantine /Applications/Mekiki.app</code></pre>
+          <p>The app is signed with a Developer ID and notarized by Apple, so it opens like any other app.</p>
         </div>
         <div class="inst">
           <h3>Linux</h3>
@@ -183,7 +182,7 @@
       <details><summary>Which files can it open?</summary><p>Linux ELF and Windows PE (<code>.exe</code>, <code>.dll</code>) for x86-64 and x86. Rust binaries get the most out of it: crates, versions and panic notes. Other programs open too, with less detail.</p></details>
       <details><summary>Does it work on stripped binaries?</summary><p>Yes. Crates and versions are still found from the paths the compiler leaves in the file, and fingerprint databases can put names back on functions.</p></details>
       <details><summary>Do I need Ghidra or Java?</summary><p>No. The Ghidra decompiler is built into Mekiki as a small native helper. Nothing else to install.</p></details>
-      <details><summary>Why is the macOS app unsigned?</summary><p>Signing needs a paid Apple account. Every file is built by GitHub Actions from the public repository; check it against <code>SHA256SUMS</code>, or build Mekiki from source.</p></details>
+      <details><summary>Is the macOS app signed?</summary><p>Yes, from v1.0.1: the app, the <code>.dmg</code> and the macOS <code>unforge</code> binaries are signed with a Developer ID and notarized by Apple. Every file is built by GitHub Actions from the public repository; you can also check it against <code>SHA256SUMS</code>, or build Mekiki from source.</p></details>
       <details><summary>Is it free?</summary><p>Yes. Mekiki is open source under MIT or Apache-2.0. The bundled Ghidra decompiler is Apache-2.0.</p></details>
     </div>
   </section>

@@ -42,11 +42,7 @@ Linux の ELF と Windows の PE（`.exe` / `.dll`）を、x86-64 と x86 で読
 
 ### 入れ方
 
-**macOS**: `.dmg` を開き、Mekiki をアプリケーションへドラッグします。Apple の証明書で署名していないので、初めてのときは、アプリケーションの Mekiki を右クリックして **開く** を選び、もう一度 **開く** を押します。「壊れている」と出たときは、ターミナルで一度だけ次を実行します。
-
-```sh
-xattr -dr com.apple.quarantine /Applications/Mekiki.app
-```
+**macOS**: `.dmg` を開き、Mekiki をアプリケーションへドラッグします。Developer ID で署名し、Apple の公証（notarization）を受けているので、ほかのアプリと同じように開けます。
 
 **Linux（AppImage）**: 実行できるようにしてから起動します。
 
@@ -95,7 +91,7 @@ Mekiki の中身は、このリポジトリにある Rust のライブラリ群 
 
 **無料ですか？** はい。MIT か Apache-2.0 のオープンソースです。
 
-**macOS 版に署名がないのはなぜですか？** 署名には有料の Apple のアカウントが要るためです。ビルドはこのリポジトリの GitHub Actions で行っています。`SHA256SUMS` で確かめるか、自分でビルドすることもできます。
+**macOS 版は署名されていますか？** はい。v1.0.1 から、アプリ・`.dmg`・macOS 版の `unforge` を Developer ID で署名し、Apple の公証を受けています。ビルドはこのリポジトリの GitHub Actions で行っています。`SHA256SUMS` で確かめるか、自分でビルドすることもできます。
 
 ---
 

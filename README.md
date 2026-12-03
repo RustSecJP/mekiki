@@ -42,11 +42,7 @@ All files and checksums (`SHA256SUMS`) are on the [releases page](https://github
 
 ### Install
 
-**macOS.** Open the `.dmg` and drag Mekiki to Applications. The app is not signed with an Apple certificate, so the first time, right-click Mekiki in Applications and choose **Open**, then **Open** again. If macOS says the app "is damaged", run this once in Terminal:
-
-```sh
-xattr -dr com.apple.quarantine /Applications/Mekiki.app
-```
+**macOS.** Open the `.dmg` and drag Mekiki to Applications. The app is signed with a Developer ID and notarized by Apple, so it opens like any other app.
 
 **Linux (AppImage).** Make the file executable, then run it:
 
@@ -95,7 +91,7 @@ Mekiki is built on **unforge**, a set of Rust libraries in this repository that 
 
 **Is it free?** Yes. Open source under MIT or Apache-2.0.
 
-**Why is the macOS app unsigned?** Signing needs a paid Apple account. The build runs on GitHub Actions from this repository; you can check the files against `SHA256SUMS` or build Mekiki yourself.
+**Is the macOS app signed?** Yes, from v1.0.1: the app, the `.dmg` and the macOS `unforge` binaries are signed with a Developer ID and notarized by Apple. The build runs on GitHub Actions from this repository; you can also check the files against `SHA256SUMS` or build Mekiki yourself.
 
 ---
 
