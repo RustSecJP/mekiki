@@ -13,7 +13,7 @@ import { Listing, type ListingHandle } from './panels/Listing'
 import { Pane } from './panels/Pane'
 import { ProgramTree, SymbolTree } from './panels/Trees'
 
-const REPO = 'https://github.com/RustSecJP/mekiki'
+const REPO = 'https://github.com/reflex-hs/mekiki'
 const now = () => new Date().toLocaleTimeString('en-GB')
 
 type Panes = { program: boolean; symbols: boolean; inspector: boolean; bottom: boolean }

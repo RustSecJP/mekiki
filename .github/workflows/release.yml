@@ -2,7 +2,7 @@
 # publishes them as a GitHub release when a `v*` tag is pushed.
 #
 # Asset names do not carry the version, so
-# https://github.com/RustSecJP/mekiki/releases/latest/download/<name>
+# https://github.com/reflex-hs/mekiki/releases/latest/download/<name>
 # always points at the newest build:
 #   Mekiki-macos-universal.dmg, Mekiki-linux-x86_64.AppImage,
 #   Mekiki-linux-amd64.deb, Mekiki-windows-x64-setup.exe,
